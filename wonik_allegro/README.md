@@ -9,6 +9,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for a full history of changes.
 
 ## Overview
 
+
 This package contains a simplified robot description (MJCF) of the [Allegro Hand
 v3](https://www.wonikrobotics.com/research-robot-hand) robot developed by [Wonik
 Robotics](https://www.wonikrobotics.com/), including both right-handed and
